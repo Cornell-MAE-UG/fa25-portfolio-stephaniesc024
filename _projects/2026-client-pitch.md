@@ -1,6 +1,6 @@
 --- 
 layout: project
-title: SLF Prototype
+title: SLF Project 
 image: /assets/images/prototypepic1.jpg
 --- 
 
