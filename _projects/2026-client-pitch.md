@@ -249,9 +249,9 @@ image: /assets/images/prototypepic1.jpg
 <hr>
 <p align="center"><b>Component List & Bill of Materials</b></p>
 <p align="center">
-  <img src="/fa25-portfolio-stephaniesc024/assets/images/BillofMaterials.jpg" alt="Component List & Bill of Materials" width="700">
+  <img src="/fa25-portfolio-stephaniesc024/assets/images/BillofMaterials.jpg" alt="Component List & Bill of Materials" width="600">
 </p>
 <p align="center"><b>ODP Poster</b></p>
 <p align="center">
-  <img src="/fa25-portfolio-stephaniesc024/assets/images/ODPPoster.jpg" alt="ODP Poster" width="700">
+  <img src="/fa25-portfolio-stephaniesc024/assets/images/ODPPoster.jpg" alt="ODP Poster" width="600">
 </p>
