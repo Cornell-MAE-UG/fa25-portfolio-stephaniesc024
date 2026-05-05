@@ -247,6 +247,6 @@ image: /assets/images/prototypepic1.jpg
 <p>Bekelja, K., &amp; Russo, J. <em>Spotted Lanternfly Discussion</em>. Zoom meeting recording, MAE 2250, Spring 2026.</p>
 <p>Cornell University. "Spotted SLFs Could Cost NYS Grape Industry Millions." <em>Cornell Chronicle</em>, January 2025. <a href="https://news.cornell.edu/stories/2025/01/spotted-SLFs-could-cost-nys-grape-industry-millions">https://news.cornell.edu/stories/2025/01/spotted-SLFs-could-cost-nys-grape-industry-millions</a></p>
 <p align="center">
-<img src="/fa25-portfolio-stephaniesc024/assets/images/BillofMaterials.jpg" alt="Bill of Materials & Component List" width="500">
-<img src="/fa25-portfolio-stephaniesc024/assets/images/ODPPoster.jpg" alt="ODP Poster" width="500">
+<img src="/fa25-portfolio-stephaniesc024/assets/images/BillofMaterials.jpg" alt="Bill of Materials & Component List" width="600">
+<img src="/fa25-portfolio-stephaniesc024/assets/images/ODPPoster.jpg" alt="ODP Poster" width="600">
 </p>
