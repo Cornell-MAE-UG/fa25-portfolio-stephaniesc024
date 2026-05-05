@@ -75,7 +75,6 @@ image: /assets/images/prototypepic1.jpg
 
 <p><p>
 <p><b>Fabrication Steps</b></p>
-
 <ol>
   <li>Cut the 12" × 12" wooden slab into three equal-width sections and glue them together with wood glue, clamped at four corners for 24 hours.</li>
   <li>Cut the PVC tube to approximately 8 inches to reduce excess and keep the mechanism manageable.</li>
