@@ -5,9 +5,11 @@ image: /assets/images/prototypepic1.jpg
 --- 
 
 <p><b>Table of Contents</b></p>
+<ul>
   <li><a href="#client-pitch">Client Pitch</a></li>
   <li><a href="#functional-prototype">Functional Prototype</a></li>
   <li><a href="#client-report">Client Report</a></li>
+</ul>
 <hr>
 <div style="text-align: center;">
   <h2 id="client-pitch">Client Pitch</h2>
