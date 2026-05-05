@@ -248,10 +248,11 @@ image: /assets/images/prototypepic1.jpg
 <p>Cornell University. "Spotted SLFs Could Cost NYS Grape Industry Millions." <em>Cornell Chronicle</em>, January 2025. <a href="https://news.cornell.edu/stories/2025/01/spotted-SLFs-could-cost-nys-grape-industry-millions">https://news.cornell.edu/stories/2025/01/spotted-SLFs-could-cost-nys-grape-industry-millions</a></p>
 <hr>
 <p align="center"><b>Bill of Materials & Component List</b></p>
-<p align="center">
-<img src="/fa25-portfolio-stephaniesc024/assets/images/BillofMaterials.jpg" alt="Bill of Materials & Component List" width="700">
-</p>
+<div style="text-align: center;">
+  <img src="/fa25-portfolio-stephaniesc024/assets/images/BillofMaterials.jpg" alt="Bill of Materials & Component List" width="700">
+</div>
+
 <p align="center"><b>ODP Poster</b></p>
-<p align="center">
-<img src="/fa25-portfolio-stephaniesc024/assets/images/ODPPoster.jpg" alt="ODP Poster" width="700">
-</p>
+<div style="text-align: center;">
+  <img src="/fa25-portfolio-stephaniesc024/assets/images/ODPPoster.jpg" alt="ODP Poster" width="700">
+</div>
