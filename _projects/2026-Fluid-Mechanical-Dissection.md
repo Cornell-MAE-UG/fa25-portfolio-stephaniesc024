@@ -7,7 +7,7 @@ technologies: [GitHub]
 
 For our FMD we're taking apart a lawn mower.
 
-**FMD Video:** [Watch the Project Video](https://youtu.be/F9s6jzZpqlI)
+[Link to our FMD Video](https://youtu.be/F9s6jzZpqlI)
 
 Our team worked collaboratively on every part of the project, including the hands-on dissection, video script, slides, and final video production.
 
