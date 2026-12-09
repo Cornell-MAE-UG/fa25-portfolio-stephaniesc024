@@ -5,4 +5,13 @@ description: Class Assignment
 technologies: [GitHub]
 ---
 
-My group is doing a dissection on a windup clock
+<object
+  data="{{ '/assets/images/mae3270_final_homework.pdf' | relative_url }}"
+  type="application/pdf"
+  width="100%"
+  height="800px">
+  <p>
+    Your browser can't display the PDF inline.
+    <a href="{{ '/assets/images/mae3270_final_homework.pdf' | relative_url }}">Download it here</a>.
+  </p>
+</object>
