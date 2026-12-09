@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Materials CAD and FEM Analysis
+title: CAD and FEM Analysis of a Torque Wrench
 description: Class Assignment
 technologies: [GitHub]
 ---
