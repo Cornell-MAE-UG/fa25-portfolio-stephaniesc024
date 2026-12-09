@@ -2,7 +2,7 @@
 layout: project
 title: CAD and FEM Analysis of a Torque Wrench
 description: Class Assignment
-technologies: [GitHub]
+technologies: [GitHub, Fusion360, Ansys, Granta]
 ---
 
 <object
